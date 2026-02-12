@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ellyseum-claude-brain-surgery",
+  "description": "Externalize Claude's auto-memory into your project directory — git-committable, portable, collaboratively editable",
+  "owner": {
+    "name": "Ellyseum",
+    "email": "jocelyn@ellyseum.dev"
+  },
+  "plugins": [
+    {
+      "name": "claude-brain-surgery",
+      "description": "Externalize Claude's auto-memory into your project directory — git-committable, portable, collaboratively editable",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ellyseum",
+        "email": "jocelyn@ellyseum.dev"
+      },
+      "source": "./"
+    }
+  ]
+}

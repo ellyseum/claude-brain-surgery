@@ -1,0 +1,11 @@
+{
+  "name": "claude-brain-surgery",
+  "version": "1.0.0",
+  "description": "Externalize Claude's auto-memory into your project directory — git-committable, portable, collaboratively editable",
+  "author": {
+    "name": "Ellyseum",
+    "email": "jocelyn@ellyseum.dev"
+  },
+  "repository": "https://github.com/ellyseum/claude-brain-surgery",
+  "keywords": ["memory", "context", "auto-memory", "symlink", "portable"]
+}
