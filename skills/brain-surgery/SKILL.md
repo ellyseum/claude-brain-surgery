@@ -28,7 +28,7 @@ Claude's auto-memory lives at:
 ~/.claude/projects/<encoded-path>/memory/
 ```
 
-The encoded path replaces all `/` with `-`, including the leading slash. So `/home/jocel/projects/foo` becomes `-home-jocel-projects-foo`.
+The encoded path replaces all `/` with `-`, including the leading slash. So `/home/you/projects/foo` becomes `-home-you-projects-foo`.
 
 Compute it:
 ```bash

@@ -1,6 +1,8 @@
 # claude-brain-surgery
 
-Externalize Claude's auto-memory into your project directory so it's git-committable and survives across machines.
+[![quality](https://github.com/ellyseum/claude-brain-surgery/actions/workflows/quality.yml/badge.svg)](https://github.com/ellyseum/claude-brain-surgery/actions/workflows/quality.yml) [![license](https://img.shields.io/github/license/ellyseum/claude-brain-surgery)](LICENSE)
+
+A Claude Code plugin that moves Claude's auto-memory into `.context/memory/` in your project and leaves a symlink behind, so the memory is git-committable and survives across machines.
 
 ## What it does
 
@@ -27,7 +29,8 @@ your-project/.context/memory/MEMORY.md                       (git-tracked)
 ## Install
 
 ```bash
-claude plugin install ellyseum/claude-brain-surgery
+claude plugin marketplace add ellyseum/claude-brain-surgery
+claude plugin install claude-brain-surgery@ellyseum-claude-brain-surgery
 ```
 
 Or via the Ellyseum plugin marketplace:
@@ -42,4 +45,7 @@ claude plugin install claude-brain-surgery
 - `.context/` is a general-purpose directory for project context files
 - `memory/` within it mirrors Claude's auto-memory structure exactly
 - Room to add other context files later (`.context/prompts/`, `.context/docs/`, etc.)
-- Pattern established in the [honeybee](https://github.com/ellyseum/honeybee) project
+
+---
+
+By [ellyseum](https://github.com/ellyseum). This repository does not accept outside contributions; issues are welcome.
